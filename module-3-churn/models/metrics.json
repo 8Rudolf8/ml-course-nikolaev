@@ -1,0 +1,115 @@
+{
+  "module": "module-3-churn",
+  "student": "Николаев Рудольф Евгеньевич",
+  "group": "АСОиУбз-23-2",
+  "instructor": "Спирин Игорь Сергеевич",
+  "trained_date": "15.12.26",
+  "random_state": 314,
+  "dataset_shape": [
+    7043,
+    21
+  ],
+  "n_features": 26,
+  "best_model": "XGBoost (Optuna)",
+  "optuna_tuning": {
+    "n_trials": 45,
+    "base_xgb_cv_roc_auc": 0.821,
+    "best_xgb_cv_roc_auc": 0.8447,
+    "cv_gain": 0.0237,
+    "best_params": {
+      "n_estimators": 100,
+      "max_depth": 2,
+      "learning_rate": 0.086427,
+      "subsample": 0.654088,
+      "colsample_bytree": 0.529404,
+      "min_child_weight": 11,
+      "gamma": 1.27948,
+      "reg_alpha": 3.335243,
+      "reg_lambda": 2.668453
+    }
+  },
+  "models": {
+    "XGBoost (Optuna)": {
+      "accuracy": 0.7566,
+      "precision": 0.527,
+      "recall": 0.8102,
+      "f1": 0.6386,
+      "roc_auc": 0.862,
+      "pr_auc": 0.6838,
+      "brier": 0.1562,
+      "train_time_sec": 1.72
+    },
+    "Calibrated XGB (Isotonic)": {
+      "accuracy": 0.7984,
+      "precision": 0.652,
+      "recall": 0.516,
+      "f1": 0.5761,
+      "roc_auc": 0.862,
+      "pr_auc": 0.6762,
+      "brier": 0.1296,
+      "train_time_sec": 2.48
+    },
+    "LightGBM": {
+      "accuracy": 0.7658,
+      "precision": 0.541,
+      "recall": 0.7754,
+      "f1": 0.6374,
+      "roc_auc": 0.8607,
+      "pr_auc": 0.6797,
+      "brier": 0.1495,
+      "train_time_sec": 0.14
+    },
+    "Random Forest": {
+      "accuracy": 0.7615,
+      "precision": 0.5343,
+      "recall": 0.7914,
+      "f1": 0.6379,
+      "roc_auc": 0.8604,
+      "pr_auc": 0.6858,
+      "brier": 0.153,
+      "train_time_sec": 0.34
+    },
+    "CatBoost": {
+      "accuracy": 0.7637,
+      "precision": 0.5382,
+      "recall": 0.7727,
+      "f1": 0.6345,
+      "roc_auc": 0.8583,
+      "pr_auc": 0.6843,
+      "brier": 0.1507,
+      "train_time_sec": 0.85
+    },
+    "XGBoost (base)": {
+      "accuracy": 0.7771,
+      "precision": 0.5641,
+      "recall": 0.7059,
+      "f1": 0.6271,
+      "roc_auc": 0.8482,
+      "pr_auc": 0.6617,
+      "brier": 0.1494,
+      "train_time_sec": 0.25
+    }
+  },
+  "business_roi": {
+    "saved_ltv_usd": 320.0,
+    "offer_cost_usd": 45.0,
+    "bayes_threshold": 0.1406,
+    "calibrated_opt_threshold": 0.13,
+    "calibrated_opt_profit_usd": 76835.0,
+    "calibrated_default_profit_usd": 48440.0
+  },
+  "worst_client": {
+    "test_idx": 223,
+    "customer_id": "5240-IJOQT",
+    "predicted_proba": 0.9434,
+    "actual_churn": 1
+  },
+  "shap_top6_mean_abs": {
+    "Contract": 0.6716,
+    "tenure": 0.2669,
+    "MonthlyCharges": 0.2287,
+    "HasFiberNoSecurity": 0.1883,
+    "TenureYears": 0.1795,
+    "TechSupport": 0.1526
+  }
+}
