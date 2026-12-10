@@ -32,7 +32,7 @@
       "F1": 0.7761,
       "ROC_AUC": 0.8698,
       "PR_AUC": 0.8586,
-      "Train_Time_ms": 5.43
+      "Train_Time_ms": 5.31
     },
     "DecisionTree": {
       "Train_Acc": 0.8483,
@@ -42,7 +42,7 @@
       "F1": 0.8154,
       "ROC_AUC": 0.8706,
       "PR_AUC": 0.832,
-      "Train_Time_ms": 2.09
+      "Train_Time_ms": 1.97
     },
     "KNN": {
       "Train_Acc": 0.986,
@@ -52,7 +52,7 @@
       "F1": 0.7597,
       "ROC_AUC": 0.8526,
       "PR_AUC": 0.832,
-      "Train_Time_ms": 1.58
+      "Train_Time_ms": 1.67
     },
     "AdaBoost": {
       "Train_Acc": 0.8062,
@@ -62,7 +62,7 @@
       "F1": 0.7727,
       "ROC_AUC": 0.8719,
       "PR_AUC": 0.8582,
-      "Train_Time_ms": 144.13
+      "Train_Time_ms": 138.22
     },
     "ExtraTrees": {
       "Train_Acc": 0.8301,
@@ -72,7 +72,7 @@
       "F1": 0.7883,
       "ROC_AUC": 0.8781,
       "PR_AUC": 0.8758,
-      "Train_Time_ms": 202.59
+      "Train_Time_ms": 206.58
     }
   }
 }

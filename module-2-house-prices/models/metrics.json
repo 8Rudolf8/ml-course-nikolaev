@@ -25,7 +25,7 @@
       "rmse_usd": 21109.0,
       "mae_usd": 13687.0,
       "r2_usd": 0.927,
-      "train_time_sec": 5.45
+      "train_time_sec": 6.09
     },
     "CatBoost Regressor (бонус)": {
       "rmse_log": 0.1057,
@@ -34,7 +34,7 @@
       "rmse_usd": 22773.0,
       "mae_usd": 13742.0,
       "r2_usd": 0.9151,
-      "train_time_sec": 1.37
+      "train_time_sec": 1.61
     },
     "ElasticNet (GridSearchCV)": {
       "rmse_log": 0.1101,
@@ -43,7 +43,7 @@
       "rmse_usd": 21306.0,
       "mae_usd": 14550.0,
       "r2_usd": 0.9257,
-      "train_time_sec": 0.65
+      "train_time_sec": 0.81
     },
     "Lasso (GridSearchCV)": {
       "rmse_log": 0.1101,
@@ -52,7 +52,7 @@
       "rmse_usd": 21281.0,
       "mae_usd": 14542.0,
       "r2_usd": 0.9258,
-      "train_time_sec": 0.45
+      "train_time_sec": 0.48
     },
     "Ridge (GridSearchCV)": {
       "rmse_log": 0.1137,
@@ -61,7 +61,7 @@
       "rmse_usd": 22061.0,
       "mae_usd": 14802.0,
       "r2_usd": 0.9203,
-      "train_time_sec": 3.34
+      "train_time_sec": 3.91
     },
     "Linear Regression (OLS)": {
       "rmse_log": 0.1232,
@@ -70,7 +70,7 @@
       "rmse_usd": 22648.0,
       "mae_usd": 15437.0,
       "r2_usd": 0.916,
-      "train_time_sec": 0.04
+      "train_time_sec": 0.36
     }
   }
 }
