@@ -1,0 +1,78 @@
+{
+  "module": "module-1-titanic",
+  "author": "Николаев Рудольф Евгеньевич",
+  "group": "АСОиУбз-23-2",
+  "instructor": "Спирин Игорь Сергеевич",
+  "trained_date": "15.12.26",
+  "random_state": 777,
+  "test_size": 0.2,
+  "n_train": 712,
+  "n_test": 179,
+  "features": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Family_Size",
+    "Is_Alone",
+    "Fare_Per_Person",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "best_accuracy_model": "DecisionTree",
+  "best_roc_auc_model": "ExtraTrees",
+  "models": {
+    "LogisticRegression": {
+      "Train_Acc": 0.7992,
+      "Accuracy": 0.8324,
+      "Precision": 0.8,
+      "Recall": 0.7536,
+      "F1": 0.7761,
+      "ROC_AUC": 0.8698,
+      "PR_AUC": 0.8586,
+      "Train_Time_ms": 5.43
+    },
+    "DecisionTree": {
+      "Train_Acc": 0.8483,
+      "Accuracy": 0.8659,
+      "Precision": 0.8689,
+      "Recall": 0.7681,
+      "F1": 0.8154,
+      "ROC_AUC": 0.8706,
+      "PR_AUC": 0.832,
+      "Train_Time_ms": 2.09
+    },
+    "KNN": {
+      "Train_Acc": 0.986,
+      "Accuracy": 0.8268,
+      "Precision": 0.8167,
+      "Recall": 0.7101,
+      "F1": 0.7597,
+      "ROC_AUC": 0.8526,
+      "PR_AUC": 0.832,
+      "Train_Time_ms": 1.58
+    },
+    "AdaBoost": {
+      "Train_Acc": 0.8062,
+      "Accuracy": 0.8324,
+      "Precision": 0.8095,
+      "Recall": 0.7391,
+      "F1": 0.7727,
+      "ROC_AUC": 0.8719,
+      "PR_AUC": 0.8582,
+      "Train_Time_ms": 144.13
+    },
+    "ExtraTrees": {
+      "Train_Acc": 0.8301,
+      "Accuracy": 0.838,
+      "Precision": 0.7941,
+      "Recall": 0.7826,
+      "F1": 0.7883,
+      "ROC_AUC": 0.8781,
+      "PR_AUC": 0.8758,
+      "Train_Time_ms": 202.59
+    }
+  }
+}
